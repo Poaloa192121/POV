@@ -1,0 +1,21 @@
+# Earth Blade F ability: "self" pulls you to the block, "players" pulls everyone within 30 blocks to it
+earthblade-pull: self
+# Trinity Trident guardian beam breaks blocks
+beam-breaks-blocks: true
+# Coloured streaks circling players who hold a weapon
+holding-aura: true
+# How long the Dragon Destroyer ride lasts
+dragon-ride-seconds: 10
+ritual-minutes: 20
+# Boss health in half-hearts (10000 suits about 20 geared players)
+boss-hp: 10000
+boss-drop-weapon: true
+# Extra armour-piercing hearts on each boss punch
+boss-melee-hearts: 2
+# true = ability damage goes through armour, so the /config numbers are what players really lose
+abilities-ignore-armour: true
+# Durability each armour piece loses per heart of ability damage (0 = off)
+armour-wear-per-heart: 6
+# Boss size (1.0 is player sized) and damage multiplier for their attacks
+boss-scale: 2.0
+boss-damage: 1.0
